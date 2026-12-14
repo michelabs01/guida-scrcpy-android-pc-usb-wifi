@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![Android](https://icons8.com) Scrcpy Lab: Controllare Android dal PC
+# <img src="https://githubusercontent.com" width="38" height="38" align="center" /> Scrcpy Lab: Controllare Android dal PC
 
 ![Android](https://shields.io)
 ![Linux](https://shields.io)
