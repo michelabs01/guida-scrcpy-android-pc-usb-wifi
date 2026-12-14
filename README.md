@@ -1,13 +1,10 @@
 <div align="center">
 
-# <img src="https://githubusercontent.com" width="38" height="38" align="center" /> Scrcpy Lab: Controllare Android dal PC
+# 📱 Scrcpy Lab: Controllare Android dal PC
 
-![Android](https://shields.io)
-![Linux](https://shields.io)
-![Windows](https://shields.io)
-![macOS](https://shields.io)
+**Android • Linux • Windows • macOS • USB & Wi-Fi**
 
-**Guida pratica per installare, configurare e usare Scrcpy su Linux, Windows e macOS via USB e Wi-Fi.**
+Guida pratica per installare, configurare e usare Scrcpy su Linux, Windows e macOS via USB e Wi-Fi.
 
 *(Nota: Scrcpy supporta solo dispositivi **Android**; per iPhone/iOS occorrono soluzioni basate su AirPlay).*
 
